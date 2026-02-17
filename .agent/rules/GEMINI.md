@@ -22,3 +22,4 @@ para poder generar el diseño de la app grafica se le debe ofrecer un flujo gene
 5. pantalla cocina
 6. 
 
+https://github.com/dart-lang/i18n/blob/main
