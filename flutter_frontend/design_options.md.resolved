@@ -1,0 +1,99 @@
+# Fiumicello App - Design Concepts
+
+Here are 5 distinct design options for the Fiumicello multi-platform application. Each theme evokes a different aspect of Italian culture while maintaining functionality for customers, staff, and management.
+
+## Option 1: "Tuscan Rustic" (Rustico Toscano)
+**Vibe:** Warm, welcoming, and traditional. Evokes the rolling hills of Tuscany and farmhouse dining.
+**Palette:**
+- **Primary:** Terracotta Orange (#E2725B)
+- **Secondary:** Olive Green (#708238)
+- **Background:** Cream/Parchment (#F5F5DC)
+- **Accents:** Dark Wood Brown (#4A3728)
+**Typography:**
+- Headers: Elegant text, serif (e.g., Playfair Display)
+- Body: Clean sans-serif (e.g., Lato) for readability.
+**Features showcased:**
+- Menu items displayed on "paper" textured cards.
+- "Farm to Table" imagery.
+- "Stone and Water" texture contrast.
+
+![Perla di Maratea Concept](/Users/macmini/.gemini/antigravity/brain/25e32000-3e2b-49de-95f6-e19b5bd346a6/fiumicello_concept_maratea_v2_1770955499393.png)
+
+---
+
+
+![Tuscan Rustic Concept](/Users/macmini/.gemini/antigravity/brain/25e32000-3e2b-49de-95f6-e19b5bd346a6/fiumicello_concept_tuscany_1770954539173.png)
+
+
+## Option 2: "Modern Milan" (Milano Moderna)
+**Vibe:** Sleek, sophisticated, and fashion-forward. Represents the luxury and modern design of Milan.
+**Palette:**
+- **Primary:** Jet Black (#222222)
+- **Secondary:** Gold/Brass (#D4AF37)
+- **Background:** Stark White (#FFFFFF) or very light grey.
+- **Accents:** Deep Red (#800020) for call-to-action buttons.
+**Typography:**
+- Headers: Thin, high-contrast sans-serif (e.g., Montserrat Light).
+- Body: Minimalist geometric sans-serif (e.g., Roboto).
+**Features showcased:**
+- High-quality, edge-to-edge food photography.
+- Minimalist navigation bars.
+- "Dark Mode" luxury option.
+
+![Modern Milan Concept](/Users/macmini/.gemini/antigravity/brain/25e32000-3e2b-49de-95f6-e19b5bd346a6/fiumicello_concept_milan_1770954553771.png)
+
+
+## Option 3: "Amalfi Breeze" (Brezza Costiera)
+**Vibe:** Fresh, bright, and cheerful. Inspired by the lemons and ceramics of the Amalfi Coast.
+**Palette:**
+- **Primary:** Lemon Yellow (#FFE135)
+- **Secondary:** Mediterranean Blue (#006994)
+- **Background:** Crisp White (#FFFFFF)
+- **Accents:** Tile patterns (Majolica style).
+**Typography:**
+- Headers: Friendly, slightly decorative serif.
+- Body: Open and airy sans-serif.
+**Features showcased:**
+- Bright, colorful icons.
+- Background patterns resembling painted tiles.
+- Very high contrast and easy to read in sunlight (good for outdoor seating).
+
+![Amalfi Breeze Concept](/Users/macmini/.gemini/antigravity/brain/25e32000-3e2b-49de-95f6-e19b5bd346a6/fiumicello_concept_amalfi_1770954607441.png)
+
+
+## Option 4: "Roman Heritage" (Eredità Romana)
+**Vibe:** Classic, timeless, and grand. Draws from the history of Rome and ancient architecture.
+**Palette:**
+- **Primary:** Tyrian Purple/Burgundy (#66023C)
+- **Secondary:** Marble White (#F2F3F4)
+- **Background:** Stone/Marble textures.
+- **Accents:** Bronze (#CD7F32).
+**Typography:**
+- Headers: Trajan or similar "Roman" caps.
+- Body: Traditional Serif (e.g., Garamond).
+**Features showcased:**
+- Column-like structural elements in the layout.
+- Formal layout, suitable for a fine-dining experience.
+
+![Roman Heritage Concept](/Users/macmini/.gemini/antigravity/brain/25e32000-3e2b-49de-95f6-e19b5bd346a6/fiumicello_concept_roman_v2_1770954826631.png)
+
+
+## Option 5: "Trattoria Night" (Notte in Trattoria)
+**Vibe:** Cozy, intimate, and authentic. Feels like a candlelit dinner in a small alleyway trattoria.
+**Palette:**
+- **Primary:** Warm Candlelight Yellow (#FFD700 - soft glow)
+- **Secondary:** Navy Blue (#000080) or Deep Charcoal.
+- **Background:** Dark mode default (Slate Grey/Black).
+- **Accents:** Chalkboard White.
+**Typography:**
+- Headers: Handwritten/Chalk style (e.g., Permanent Marker or similar script).
+- Body: Readable rounded sans-serif.
+**Features showcased:**
+- "Chalkboard" daily specials menu.
+- Warm, glowing UI elements.
+- Focus on "specials" and wine lists.
+
+![Trattoria Night Concept](/Users/macmini/.gemini/antigravity/brain/25e32000-3e2b-49de-95f6-e19b5bd346a6/fiumicello_concept_trattoria_1770954578692.png)
+
+
+
